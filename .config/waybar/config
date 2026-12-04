@@ -11,7 +11,8 @@
         "tooltip-format": "{total:0.2f}/{swapTotal:0.2f}"
     },
     "pulseaudio": {
-        "format-muted": "muted"
+        "format-muted": "muted",
+        "on-click": "flatpak run org.pulseaudio.pavucontrol"
     },
     "clock": {
         "interval": 5,
