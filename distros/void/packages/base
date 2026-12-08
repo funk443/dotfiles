@@ -4,7 +4,6 @@ PopCorn
 Vulkan-Tools
 Waybar
 acl-progs
-alacritty
 base-devel
 base-system
 bash-completion
@@ -25,6 +24,7 @@ flatpak
 font-inter-variable
 font-iosevka
 fonts-roboto-ttf
+foot
 git
 git-lfs
 graphviz
