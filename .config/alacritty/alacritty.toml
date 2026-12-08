@@ -1,6 +1,6 @@
 [font]
 
-normal = {family = "Iosevka Term"}
+normal = {family = "Iosevka Term", style = "Regular"}
 size = 18
 
 [window]
