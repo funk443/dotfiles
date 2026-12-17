@@ -10,6 +10,11 @@
      ("gnu"    . "https://elpa.gnu.org/packages/")
      ("nongnu" . "https://elpa.nongnu.org/nongnu/"))))
 
+(use-package alabaster-themes
+  :ensure t
+  :config
+  (load-theme 'alabaster-themes-dark t))
+
 (use-package eglot
   :custom
   (eglot-autoshutdown t))
