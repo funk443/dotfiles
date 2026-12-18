@@ -52,6 +52,7 @@
 
 (defun id-set-fonts ()
   (let ((mono "Iosevka")
+        (mono2 "Ubuntu Mono")
         (sans "Noto Sans CJK TC")
         (serif "Noto Serif CJK TC")
         (cjk-tc "Noto Sans CJK TC")
@@ -62,6 +63,9 @@
                           :height 200)
       (set-face-attribute 'fixed-pitch nil
                           :family mono
+                          :inherit 'default)
+      (set-face-attribute 'fixed-pitch-serif nil
+                          :family mono2
                           :inherit 'default)
       (set-face-attribute 'variable-pitch nil
                           :family sans
