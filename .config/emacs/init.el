@@ -38,15 +38,12 @@
   (make-directory +id-rubbish-dir+))
 (setopt backup-directory-alist `(("." . ,+id-rubbish-dir+)))
 
-(defconst +id-socket-dir+ (concat user-emacs-directory "socket")
-  "A directory for Emacs server's socket.
-
-By default, the socket is placed in XDG_RUNTIME_DIR, which gets cleaned
-up after the user logs out.")
-(unless (file-directory-p +id-socket-dir+)
-  (make-directory +id-socket-dir+))
-(chmod +id-socket-dir+ #o700)
-(setopt server-socket-dir +id-socket-dir+)
+(defconst +id-server-dir+ (concat user-emacs-directory "server"))
+(unless (file-directory-p +id-server-dir+)
+  (make-directory +id-server-dir+))
+(chmod +id-server-dir+ #o700)
+(setopt server-socket-dir +id-server-dir+
+        server-auth-dir +id-server-dir+)
 
 (defun id-insert-tab (&optional arg)
   "This is like Neovim's i_ctrl-t."
