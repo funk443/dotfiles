@@ -22,7 +22,6 @@ ffmpeg
 fish-shell
 flatpak
 font-iosevka
-fonts-roboto-ttf
 foot
 git
 git-lfs
@@ -68,6 +67,7 @@ swaylock
 terminus-font
 tmux
 tree
+ttf-ubuntu-font-family
 tumbler
 uv
 void-docs
