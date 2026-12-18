@@ -18,7 +18,7 @@
      "ncftp" "ncmpcpp" "mutt" "pine" "tin" "trn" "elm" "mpv"))
  '(fill-column 80)
  '(frame-resize-pixelwise t)
- '(grep-command "rg -nH --no-heading --null -e ")
+ '(grep-command "rg -nH0 --no-heading -e ")
  '(grep-use-null-device nil)
  '(indent-tabs-mode nil)
  '(indicate-empty-lines t)
