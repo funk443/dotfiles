@@ -45,11 +45,6 @@
 (setopt server-socket-dir +id-server-dir+
         server-auth-dir +id-server-dir+)
 
-(defun id-insert-tab (&optional arg)
-  "This is like Neovim's i_ctrl-t."
-  (interactive "P")
-  (insert-tab arg))
-
 (defun id-set-fonts ()
   (let ((mono "Iosevka")
         (mono2 "Ubuntu Mono")
@@ -88,7 +83,6 @@
 (keymap-global-unset "C-z")
 (keymap-global-unset "C-x C-z")
 (keymap-global-set "<f5>" #'compile)
-(keymap-global-set "M-i" #'id-insert-tab)
 
 ;; Set indent offset of major modes here, so I can use the `tab-width` variable.
 (setopt tab-width 4
