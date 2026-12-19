@@ -32,8 +32,7 @@
 (use-package fd-dired
   :ensure t)
 
-(defconst +id-rubbish-dir+ (concat user-emacs-directory "rubbish")
-  "A directory for Emacs to dump all those backup files in.")
+(defconst +id-rubbish-dir+ (concat user-emacs-directory "rubbish"))
 (unless (file-directory-p +id-rubbish-dir+)
   (make-directory +id-rubbish-dir+))
 (setopt backup-directory-alist `(("." . ,+id-rubbish-dir+)))
@@ -49,7 +48,6 @@
   (let ((mono "Iosevka")
         (mono2 "Ubuntu Mono")
         (sans "Noto Sans CJK TC")
-        (serif "Noto Serif CJK TC")
         (cjk-tc "Noto Sans CJK TC")
         (cjk-jp "Noto Sans CJK JP"))
     (when (display-graphic-p nil)
